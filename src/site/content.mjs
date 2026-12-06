@@ -6,10 +6,9 @@ export const stages=[
  {time:23,label:'Integrated system',title:'One connected recovery train.',text:'Adsorption, elution, heat exchange and crystallisation are brought together for integration with an industrial wastewater line.',detail:'The wide view shows the equipment skids, pipe connections, control cabinet and installation space.'}
 ];
 export const team=[
- {name:'Dr. Zhanheng Lyu',role:'Chief Executive Officer',image:'zhanheng.webp',bio:'PhD research at The University of Queensland focused on lithium-ion separation from battery wastewater. Leads the technology direction and scientific strategy.'}
+ {name:'Dr. Zhanheng Lyu',role:'Chief Executive Officer',image:'zhanheng.webp',bio:'Leads Evermatter’s technology direction and scientific strategy for recovering valuable materials from battery wastewater.'}
 ];
 export const milestones=[
- {date:'10 September 2026',iso:'2026-09-10',title:'CEO completes a PhD at UQ',text:'Dr. Zhanheng Lyu completes a PhD at The University of Queensland, anchoring Evermatter’s scientific foundation.'},
  {date:'12 September 2026',iso:'2026-09-12',title:'Founding team visits Japan',text:'The founding team travels to Japan for business visits and partnership conversations.'},
  {date:'14 September 2026',iso:'2026-09-14',title:'Joins the EnergyLab Supercharge cohort',text:'Selected for the fourth cohort of the Supercharge Australian Innovation Challenge by EnergyLab.'},
  {date:'16 September 2026',iso:'2026-09-16',title:'Evermatter is incorporated',text:'Formal incorporation marks the start of the company.'},
