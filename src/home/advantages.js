@@ -21,7 +21,7 @@ export const panels=[
     <div class="resource-visual">
       ${picture('crystalliser','Crystalliser for the proposed KPF₆ recovery route','KPF₆ crystallisation')}
       <div class="material-map" role="img" aria-label="Concept material flow: PF6-bearing battery wastewater enters selective recovery, with a KPF6 product target, a resin-reuse target and a remaining water stream requiring further treatment"><div class="material-source"><span class="water-swatch" aria-hidden="true"></span><strong>Battery wastewater</strong><span>PF₆⁻-bearing feed</span></div><span class="map-arrow" aria-hidden="true">↓</span><div class="recovery-node">Selective capture<br>and proposed regeneration</div><div class="material-outputs"><div><strong>KPF₆ recovery</strong><span>Product target</span></div><div><strong>Resin reuse</strong><span>Development target</span></div><div><strong>Remaining water</strong><span>Further treatment</span></div></div></div>
-    </div>${qualifier('Evermatter also crystallises lithium carbonate (Li₂CO₃) from lithium-bearing solutions.')}`}
+    </div>${qualifier('The same recovery process also produces lithium carbonate (Li₂CO₃).')}`}
 ];
 export function renderAdvantage(container,index){
   const panel=panels[index];

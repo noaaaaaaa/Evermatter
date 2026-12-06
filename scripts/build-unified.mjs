@@ -7,7 +7,7 @@ await mkdir(path.join(out,'assets/home'),{recursive:true});
 const originalLogo=await readFile(path.join(root,'src/assets/logo.webp'));
 const mark=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="300 40 850 850" width="850" height="850"><image width="1450" height="1085" preserveAspectRatio="xMidYMid meet" xlink:href="data:image/webp;base64,${originalLogo.toString('base64')}"/></svg>`;
 await writeFile(path.join(out,'assets/logo-mark.svg'),mark);
-const assets=['home/resin.jpg','home/columns.jpg','home/heat.jpg','home/crystalliser.jpg','home/system.jpg','home/electric-car.jpg','home/dm-sans.font','home/DM-Sans-OFL.txt','zhanheng.webp','ambc-pitch.jpg','evermatter-process-clean.mp4','process-captions-clean.vtt'];
+const assets=['home/resin.jpg','home/columns.jpg','home/heat.jpg','home/crystalliser.jpg','home/system.jpg','home/electric-car.jpg','home/dm-sans.font','home/DM-Sans-OFL.txt','evermatter-process-clean.mp4','process-captions-clean.vtt'];
 for(const file of assets){await mkdir(path.dirname(path.join(out,'assets',file)),{recursive:true});await cp(path.join(root,'src/assets',file),path.join(out,'assets',file));}
 // Existing media URLs also serve clean exports, with no baked overlays.
 await cp(path.join(root,'src/assets/evermatter-process-clean.mp4'),path.join(out,'assets/evermatter-process-v2.mp4'));
@@ -29,8 +29,8 @@ if(/concept|watermark|Huashu-Design/i.test(home))throw Error('Unexpected media l
 await writeFile(path.join(out,'index.html'),home);
 for(const [route,title,description,body] of [
  ['about','Company','The scientists and builders developing electrolyte recovery from battery wastewater.',about()],
- ['technology','Technology','Selective separation and crystallisation routes for KPF₆ and Li₂CO₃.',technology()],
- ['milestones','Milestones','Evermatter’s company milestones and CEO pitch at AMBC.',milestonePage()],
+ ['technology','Technology','One recovery process for potassium hexafluorophosphate and lithium carbonate.',technology()],
+ ['milestones','Milestones','Evermatter’s company milestones, partnerships and public presentations.',milestonePage()],
  ['contact','Contact','Discuss wastewater treatment, pilot integration and recovery with Evermatter.',contact()]
 ]){await mkdir(path.join(out,route),{recursive:true});await writeFile(path.join(out,route,'index.html'),documentPage({title,description,route,body}));}
 const baseCSS=await readFile(path.join(root,'src/home/base.css'),'utf8');
@@ -42,4 +42,4 @@ await writeFile(path.join(out,'404.html'),documentPage({route:'',title:'Page not
 await writeFile(path.join(out,'.nojekyll'),'');
 await writeFile(path.join(out,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: https://evermatter.tech/sitemap.xml\n');
 await writeFile(path.join(out,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['','technology','about','milestones','contact'].map(route=>'<url><loc>https://evermatter.tech/'+route+(route?'/':'')+'</loc></url>').join('')+'</urlset>');
-console.log('Built five unified pages, original-proportion brand mark, AMBC photo and clean process film.');
+console.log('Built five unified pages, brand mark and process film.');
