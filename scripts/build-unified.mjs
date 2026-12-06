@@ -7,7 +7,7 @@ await mkdir(path.join(out,'assets/home'),{recursive:true});
 const originalLogo=await readFile(path.join(root,'src/assets/logo.webp'));
 const mark=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="300 40 850 850" width="850" height="850"><image width="1450" height="1085" preserveAspectRatio="xMidYMid meet" xlink:href="data:image/webp;base64,${originalLogo.toString('base64')}"/></svg>`;
 await writeFile(path.join(out,'assets/logo-mark.svg'),mark);
-const assets=['home/resin.jpg','home/columns.jpg','home/heat.jpg','home/crystalliser.jpg','home/system.jpg','home/electric-car.jpg','home/dm-sans.font','home/DM-Sans-OFL.txt','zhanheng.webp','raya.webp','ambc-pitch.jpg','evermatter-process-clean.mp4','process-captions-clean.vtt'];
+const assets=['home/resin.jpg','home/columns.jpg','home/heat.jpg','home/crystalliser.jpg','home/system.jpg','home/electric-car.jpg','home/dm-sans.font','home/DM-Sans-OFL.txt','zhanheng.webp','ambc-pitch.jpg','evermatter-process-clean.mp4','process-captions-clean.vtt'];
 for(const file of assets){await mkdir(path.dirname(path.join(out,'assets',file)),{recursive:true});await cp(path.join(root,'src/assets',file),path.join(out,'assets',file));}
 // Existing media URLs also serve clean exports, with no baked overlays.
 await cp(path.join(root,'src/assets/evermatter-process-clean.mp4'),path.join(out,'assets/evermatter-process-v2.mp4'));
