@@ -1,9 +1,9 @@
 export const stages=[
- {time:0,label:'Selective capture',title:'PF₆⁻ capture at the resin bed.',text:'Battery wastewater passes through an ion-exchange resin bed. Selective adsorption has been tested in actual battery wastewater.',detail:'The yellow-green stream shows the wastewater passing through the packing; capture does not imply decolourisation.'},
- {time:6,label:'Alternating columns',title:'Capture and elution in alternating columns.',text:'The multi-column design alternates adsorption and elution duties, allowing loaded columns to regenerate while other columns treat the incoming stream.',detail:'The animation shows four connected columns and their shared valves and manifolds.'},
- {time:13,label:'Elution & heat exchange',title:'Rich eluate moves into the thermal circuit.',text:'The proposed thermal-elution stage releases captured PF₆⁻. The rich eluate then passes through a heat exchanger before crystallisation.',detail:'The close-up follows the liquid connection from the column module to the heat exchanger.'},
- {time:18,label:'Crystallisation',title:'An ambient-temperature crystallisation stage.',text:'A fluidised-bed crystallisation stage is being developed to recover KPF₆ at ambient temperature.',detail:'The cutaway shows the vessel, circulating bed and growing crystals.'},
- {time:23,label:'Integrated system',title:'One connected recovery train.',text:'Adsorption, elution, heat exchange and crystallisation are brought together for integration with an industrial wastewater line.',detail:'The wide view shows the equipment skids, pipe connections, control cabinet and installation space.'}
+ {time:0,label:'Selective capture',title:'Selective ion exchange',text:'Capture PF₆⁻ from battery wastewater.'},
+ {time:6,label:'Alternating columns',title:'Alternating columns',text:'Alternate adsorption and resin regeneration.'},
+ {time:13,label:'Elution & heat exchange',title:'Elution and heat exchange',text:'Release captured PF₆⁻ and condition the eluate.'},
+ {time:18,label:'Crystallisation',title:'Product crystallisation',text:'Crystallise potassium hexafluorophosphate (KPF₆).'},
+ {time:23,label:'Integrated system',title:'Modular recovery train',text:'Combine separation and crystallisation in one system.'}
 ];
 export const team=[
  {name:'Dr. Zhanheng Lyu',role:'Chief Executive Officer',image:'zhanheng.webp',bio:'Leads Evermatter’s technology direction and scientific strategy for recovering valuable materials from battery wastewater.'}

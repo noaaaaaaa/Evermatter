@@ -15,7 +15,7 @@ await cp(path.join(root,'src/assets/home/system.jpg'),path.join(out,'assets/proc
 for(const name of ['resin','columns','heat','crystalliser','system']){const data=await readFile(path.join(root,'src/assets/home',name+'.jpg'));if(data.readUInt16BE(0)!==0xffd8||data.includes(Buffer.from('Blender:'))||data.includes(Buffer.from('C:\\Users\\')))throw Error('Expected metadata-clean JPEG export: '+name);}
 const describeVisuals=value=>value
  .replaceAll(' · Original concept rendering','').replaceAll(' · Concept rendering','').replaceAll(' · Concept render, not a product photograph','').replaceAll(' · Concept render','')
- .replaceAll('28-second process film · Concept installation. ','Follow the liquid from resin capture to the integrated recovery train. ').replaceAll(' · Concept installation','')
+ .replaceAll('28-second process film · Concept installation. ','KPF₆ recovery process. ').replaceAll(' · Concept installation','')
  .replaceAll('Concept equipment only. ','').replaceAll('Concept material flow. ','').replaceAll('Concept installation of ','').replaceAll('Concept rendering of ','').replaceAll('concept rendering of ','')
  .replaceAll(' — original concept rendering','').replaceAll(' concept animation',' animation').replaceAll('Concept integrated recovery system','Integrated recovery system')
  .replaceAll('Concept route comparison, not a balanced reaction or product-equivalence claim. Recovered KPF₆ is not finished LiPF₆.','The upper row shows HF-based virgin LiPF₆ production; the lower row shows KPF₆ recovery from PF₆⁻ already in wastewater.')
@@ -29,7 +29,7 @@ if(/concept|watermark|Huashu-Design/i.test(home))throw Error('Unexpected media l
 await writeFile(path.join(out,'index.html'),home);
 for(const [route,title,description,body] of [
  ['about','Company','The scientists and builders developing electrolyte recovery from battery wastewater.',about()],
- ['technology','Technology','Selective PF₆⁻ capture, regeneration development and KPF₆ recovery for battery wastewater.',technology()],
+ ['technology','Technology','Selective separation and crystallisation routes for KPF₆ and Li₂CO₃.',technology()],
  ['milestones','Milestones','Evermatter’s company milestones and CEO pitch at AMBC.',milestonePage()],
  ['contact','Contact','Discuss wastewater treatment, pilot integration and recovery with Evermatter.',contact()]
 ]){await mkdir(path.join(out,route),{recursive:true});await writeFile(path.join(out,route,'index.html'),documentPage({title,description,route,body}));}
