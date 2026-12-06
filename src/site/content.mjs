@@ -7,7 +7,6 @@ export const stages=[
 ];
 export const team=[
  {name:'Dr. Zhanheng Lyu',role:'Chief Executive Officer',image:'zhanheng.webp',bio:'PhD research at The University of Queensland focused on lithium-ion separation from battery wastewater. Leads the technology direction and scientific strategy.'},
- {name:'Dr. Song Cao',role:'Chief Operating Officer',image:'song.webp',bio:'Experience in resin development and PhD work on water-treatment process scale-up. Connects technology development with industry partnerships and deployment.'},
  {name:'Raya Lin',role:'Chief Financial Officer',image:'raya.webp',bio:'Leads unit economics, capital strategy and governance as Evermatter develops its commercial pathway.'}
 ];
 export const milestones=[
